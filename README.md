@@ -1,68 +1,120 @@
-# 👋 Hi, I'm Ajay Kumar
+<!-- CYBER AI DEVELOPER PROFILE -->
 
-### AI & Machine Learning Enthusiast | Developer | Technology Explorer
+<div align="center">
 
-I am a Computer Science student specializing in Artificial Intelligence and Machine Learning, passionate about building intelligent applications and solving real-world problems through technology.
+<img src="assets/github-banner.png" width="100%" alt="Ajay Kumar - AI and ML Developer"/>
+
+# ⚡ AJAY KUMAR
+
+### `AI & ML DEVELOPER` | `PYTHON DEVELOPER` | `TECH ENTHUSIAST`
+
+**Turning Ideas into Intelligent Solutions 🚀**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Ajaykumar1402--Ai-0d1117?style=for-the-badge&logo=github)](https://github.com/Ajaykumar1402-Ai)
+[![Profile Views](https://komarev.com/ghpvc/?username=Ajaykumar1402-Ai&style=for-the-badge&color=blueviolet)](https://github.com/Ajaykumar1402-Ai)
+
+</div>
+
+---
+
+## 🧠 ABOUT ME
+
+I'm a Computer Science student specializing in **Artificial Intelligence and Machine Learning**, interested in developing intelligent applications that solve real-world problems.
 
 - 🎓 CSE – Artificial Intelligence & Machine Learning
-- 🤖 Interested in Artificial Intelligence and Machine Learning
-- 💻 Exploring Full Stack Development
-- 🚀 Building practical AI-powered projects
-- 🌱 Continuously learning and improving my development skills
+- 🤖 Exploring AI, Machine Learning and Deep Learning
+- 💻 Learning Python, Java and Full Stack Development
+- 🚀 Building practical, AI-powered applications
+- 🌱 Constantly learning, experimenting and improving
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## ⚙️ TECH STACK
 
-**Programming Languages**
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+### Programming Languages
 
-**AI & Machine Learning**
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,c" />
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+### AI / ML
 
-**Development Tools**
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" />
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+### Web Development & Tools
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,git,github,vscode" />
+
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 FEATURED PROJECTS
 
-### 🫁 Multimodal TB Detection System – TB-Vision Pro
-An AI-powered tuberculosis screening project combining chest X-ray analysis and clinical symptoms to support early detection.
+### 🫁 01. Multimodal TB Detection System
 
-### 🎙️ Veera – AI-Powered Real-Time Voice Assistant
-An intelligent voice assistant designed to understand natural language and provide real-time responses.
+**TB-Vision Pro**
 
-### 🎬 AI-VIDEO
+AI-based tuberculosis screening project combining chest X-ray analysis and clinical symptoms.
+
+- Multimodal AI approach
+- Medical image analysis
+- Lung-zone segmentation
+
+[Explore Repository →](https://github.com/Ajaykumar1402-Ai/Multimodal-TB-Detection-System)
+
+### 🎙️ 02. Veera – Real-Time Voice Assistant
+
+An AI-powered voice assistant designed to understand natural language and provide real-time responses.
+
+[Explore Repository →](https://github.com/Ajaykumar1402-Ai/Veera-AI-Powered-Real-Time-Voice-Assistant)
+
+### 🎬 03. AI-VIDEO
+
 An AI-focused video generation and development project.
 
-### 💻 Portfolio Projects
-Personal projects exploring web development and application building.
+[Explore Repository →](https://github.com/Ajaykumar1402-Ai/AI-VIDEO)
+
+### 💻 04. Portfolio
+
+Personal portfolio and web development projects.
+
+[Explore Repository →](https://github.com/Ajaykumar1402-Ai/portfolio-)
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GITHUB ANALYTICS
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ajaykumar1402-Ai&show_icons=true&theme=tokyonight&hide_border=true)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ajaykumar1402-Ai&layout=compact&theme=tokyonight&hide_border=true)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ajaykumar1402-Ai&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=9D4EDD"/>
 
----
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ajaykumar1402-Ai&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF"/>
 
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, exploring new technologies, and collaborating on innovative projects.
-
-**GitHub:** [Ajaykumar1402-Ai](https://github.com/Ajaykumar1402-Ai)
+</div>
 
 ---
 
-⭐ *Building, learning, and growing one project at a time.*
+## 🔥 CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ajaykumar1402-Ai&bg_color=0D1117&color=00D9FF&line=9D4EDD&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+## 🌐 CONNECT WITH ME
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Ajaykumar1402-Ai)
+
+**Open to learning, collaboration and building innovative projects.**
+
+### `DREAM BIG • BUILD SMART • INNOVATE ALWAYS`
+
+⭐ Thanks for visiting my profile!
+
+</div>
